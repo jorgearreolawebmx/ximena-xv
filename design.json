@@ -1,0 +1,379 @@
+{
+ "app": "Weddit Studio",
+ "version": "0.14.3",
+ "schema": 2,
+ "projectName": "Ximena - Mis XV",
+ "exportedAt": "2026-12-18T10:41:46.746Z",
+ "pageSettings": {
+  "frameMaxWidth": 430,
+  "introOuterColor": "#a95a62",
+  "invitationOuterColor": "#3a0e18",
+  "introMode": "tap",
+  "introTransition": "fade",
+  "introAutoSeconds": 4,
+  "introFit": "cover",
+  "introTransitionMs": 800,
+  "introTransitionEasing": "ease",
+  "introTransitionDirection": "up",
+  "introTransitionIntensity": 1,
+  "introOpenMode": "immediate"
+ },
+ "backgroundBehavior": {
+  "scope": "mobile-column",
+  "position": "sticky",
+  "fit": "cover",
+  "screenWidth": 1080,
+  "screenHeight": 1920,
+  "contentScrollsAbove": true,
+  "stretchesToContentHeight": false
+ },
+ "workspaces": {
+  "intro": {
+   "width": 1080,
+   "height": 1920,
+   "layers": [
+    {
+     "id": "layer_ztaxcxye2",
+     "name": "Elementos de intro",
+     "opacity": 100,
+     "objects": [
+      {
+       "id": "video_e5axh3s8e",
+       "type": "video",
+       "name": "sobre",
+       "x": 0,
+       "y": 0,
+       "w": 1080,
+       "h": 1920,
+       "rotation": 0,
+       "opacity": 100,
+       "src": "assets/sobre.mp4",
+       "natW": 1080,
+       "natH": 1920,
+       "fit": "cover",
+       "focusX": 50,
+       "focusY": 50,
+       "mediaZoom": 1,
+       "radius": 0,
+       "autoplay": true,
+       "loop": true,
+       "muted": true
+      }
+     ]
+    }
+   ]
+  },
+  "background": {
+   "width": 1080,
+   "height": 1920,
+   "layers": [
+    {
+     "id": "layer_w3hi3xye2",
+     "name": "Fondo de pantalla",
+     "opacity": 100,
+     "objects": [
+      {
+       "id": "video_4vyhz7v99",
+       "type": "video",
+       "name": "fondo",
+       "x": 0,
+       "y": 0,
+       "w": 1080,
+       "h": 1920,
+       "rotation": 0,
+       "opacity": 100,
+       "src": "assets/fondo.mp4",
+       "natW": 720,
+       "natH": 1280,
+       "fit": "cover",
+       "focusX": 50,
+       "focusY": 50,
+       "mediaZoom": 1,
+       "radius": 0,
+       "autoplay": true,
+       "loop": true,
+       "muted": true
+      }
+     ]
+    }
+   ]
+  },
+  "invitation": {
+   "width": 1080,
+   "height": 1775,
+   "layers": [
+    {
+     "id": "layer_kyphhnye2",
+     "name": "Contenido principal",
+     "opacity": 100,
+     "objects": [
+      {
+       "id": "image_fgq3z5vdb",
+       "type": "image",
+       "name": "portada",
+       "x": -150.208,
+       "y": -267.799,
+       "w": 1464.231,
+       "h": 2196.346,
+       "rotation": 0,
+       "opacity": 100,
+       "clipId": "clip_2fpnmj0nr",
+       "clipRole": "content",
+       "src": "assets/web/portada.webp",
+       "natW": 1080,
+       "natH": 1620,
+       "fit": "cover",
+       "focusX": 50,
+       "focusY": 50,
+       "mediaZoom": 1,
+       "radius": 0
+      },
+      {
+       "id": "rect_fcc620u9d",
+       "type": "rect",
+       "name": "Rectángulo",
+       "x": -39.538,
+       "y": 0,
+       "w": 1119.538,
+       "h": 1971.914,
+       "rotation": 0,
+       "opacity": 0,
+       "clipId": "clip_2fpnmj0nr",
+       "clipRole": "mask",
+       "fill": "#d8c6af",
+       "stroke": "#604a31",
+       "strokeWidth": 0,
+       "radius": 0
+      }
+     ]
+    },
+    {
+     "id": "layer_lgtqrvfld",
+     "name": "Portada",
+     "opacity": 100,
+     "objects": [
+      {
+       "id": "rect_lnpffrpm7",
+       "type": "rect",
+       "name": "Rectángulo",
+       "x": -40,
+       "y": -20,
+       "w": 1160,
+       "h": 560,
+       "rotation": 0,
+       "opacity": 0,
+       "fill": "#7f3864",
+       "stroke": "#604a31",
+       "strokeWidth": 0,
+       "radius": 0,
+       "gradient": {
+        "type": "linear",
+        "angle": 90,
+        "scale": 100,
+        "cx": 50,
+        "cy": 50,
+        "ox": 0,
+        "oy": 0,
+        "c1": "#7f3864",
+        "c2": "#7f3864",
+        "stops": [
+         {
+          "p": 0,
+          "color": "#5f2449",
+          "alpha": 82,
+          "mid": 50
+         },
+         {
+          "p": 55,
+          "color": "#7f3864",
+          "alpha": 52,
+          "mid": 50
+         },
+         {
+          "p": 100,
+          "color": "#7f3864",
+          "alpha": 0,
+          "mid": 50
+         }
+        ]
+       }
+      },
+      {
+       "id": "rect_eqne4aauz",
+       "type": "rect",
+       "name": "Rectángulo",
+       "x": -40,
+       "y": 800,
+       "w": 1160,
+       "h": 975,
+       "rotation": 0,
+       "opacity": 100,
+       "fill": "#3a0e18",
+       "stroke": "#604a31",
+       "strokeWidth": 0,
+       "gradient": {
+        "type": "linear",
+        "angle": 270,
+        "scale": 100,
+        "cx": 50,
+        "cy": 50,
+        "ox": 0,
+        "oy": 0,
+        "c1": "#3a0e18",
+        "c2": "#3a0e18",
+        "stops": [
+         {
+          "p": 0,
+          "color": "#3a0e18",
+          "alpha": 100,
+          "mid": 50
+         },
+         {
+          "p": 32,
+          "color": "#3a0e18",
+          "alpha": 97,
+          "mid": 50
+         },
+         {
+          "p": 52,
+          "color": "#3a0e18",
+          "alpha": 84,
+          "mid": 50
+         },
+         {
+          "p": 70,
+          "color": "#3a0e18",
+          "alpha": 52,
+          "mid": 50
+         },
+         {
+          "p": 86,
+          "color": "#3a0e18",
+          "alpha": 20,
+          "mid": 50
+         },
+         {
+          "p": 100,
+          "color": "#3a0e18",
+          "alpha": 0,
+          "mid": 50
+         }
+        ]
+       },
+       "radius": 0
+      },
+      {
+       "id": "image_logo",
+       "type": "image",
+       "name": "Logo Ximena",
+       "x": 170.0,
+       "y": 960.7272727272727,
+       "w": 740,
+       "h": 474.27272727272725,
+       "rotation": 0,
+       "opacity": 100,
+       "src": "assets/web/recursos/logo.webp",
+       "natW": 1100,
+       "natH": 705,
+       "fit": "contain",
+       "focusX": 50,
+       "focusY": 50,
+       "mediaZoom": 1,
+       "radius": 0
+      },
+      {
+       "id": "countdown_pnn10i1cw",
+       "type": "countdown",
+       "name": "Cuenta regresiva",
+       "x": 75.5,
+       "y": 1470,
+       "w": 929,
+       "h": 242,
+       "rotation": 0,
+       "opacity": 100,
+       "cd": {
+        "style": "elegant",
+        "targetUtc": "2028-05-13T06:00:00.000Z",
+        "date": "2028-05-13",
+        "time": "",
+        "timezone": "America/Mexico_City",
+        "active": true,
+        "paused": false,
+        "units": [
+         "days",
+         "hours",
+         "minutes",
+         "seconds"
+        ],
+        "pad": true,
+        "endMode": "message",
+        "endText": "¡Hoy es el gran día!",
+        "unitScale": {
+         "days": 100,
+         "hours": 100,
+         "minutes": 100,
+         "seconds": 100
+        },
+        "numberFont": "Lora",
+        "numberSize": 118,
+        "numberWeight": "600",
+        "numberColor": "#fdeee8",
+        "numberTracking": 0,
+        "labelFont": "Montserrat",
+        "labelSize": 30,
+        "labelWeight": "600",
+        "labelColor": "#f0bda8",
+        "labelCase": "upper",
+        "labelTracking": 2,
+        "labelText": {},
+        "gapUnits": 52,
+        "gapNumberLabel": 14,
+        "lineHeight": 1,
+        "align": "center",
+        "separator": "dot",
+        "separatorColor": "#d1947c",
+        "card": "none",
+        "cardFill": "#f6efe6",
+        "cardStroke": "#d8c6af",
+        "cardPad": 18
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "intro": {
+  "start": "manual",
+  "tapAnywhere": false,
+  "openWhenFinished": true,
+  "allowSkip": true,
+  "skipLabel": "Saltar intro",
+  "loopIntro": false,
+  "duration": 3.422,
+  "clips": [
+   {
+    "objectId": "video_e5axh3s8e",
+    "in": 0,
+    "out": 3.422,
+    "start": 0,
+    "muted": false
+   }
+  ],
+  "button": {
+   "objectId": "",
+   "enabled": false,
+   "appearAt": 0,
+   "hideAt": 0
+  },
+  "openMode": "immediate",
+  "transition": {
+   "type": "fade",
+   "ms": 800,
+   "easing": "ease",
+   "direction": "up",
+   "intensity": 1
+  }
+ },
+ "fonts": []
+}
